@@ -1,4 +1,4 @@
-**# LiTik — Integrated Market-to-Operations Project (UAS)
+# LiTik — Integrated Market-to-Operations Project (UAS)
 
 Repository portofolio akademik untuk mata kuliah **21S2103 Pengantar Pemasaran** (S-1 Manajemen Rekayasa, Institut Teknologi Del, Semester 3, TA 2026/2027).
 
