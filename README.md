@@ -19,8 +19,8 @@ Repository portofolio akademik untuk mata kuliah **21S2103 Pengantar Pemasaran**
 - `kode_atau_catatan/` — Kode/notebook atau catatan pendukung (jika digunakan)
 
 ## Tautan Pengumpulan (ECourse)
-- Laporan PDF: 
-- Dashboard/Workbook: 
+- Laporan PDF: bentuk file
+- Dashboard/Workbook: bentuk file
 - Video Demonstrasi (40–50 menit): *(https://youtu.be/9pMmsPJLdxY)*
 
 ## Catatan Integritas & Penggunaan AI
